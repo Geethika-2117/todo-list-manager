@@ -1,2 +1,1 @@
-def view_tasks(tasks):
-    pass
+status = "Completed" if task["completed"] else "Pending"
